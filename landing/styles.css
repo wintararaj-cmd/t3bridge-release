@@ -1,25 +1,25 @@
 /* =====================================================
-   t3Bridge Landing Page — Stitch Palette + Whitepace Layout
+   t3Bridge Landing Page — Ink / Navy / Royal / Lime / White
    ===================================================== */
 
 :root {
-  --navy: #271718;
-  --navy-dark: #1E0F10;
-  --inverse-surface: #3E2C2D;
-  --blue: #95002A;
-  --blue-hover: #BE123C;
-  --secondary: #1D4ED8;
-  --tertiary: #00524B;
-  --tertiary-container: #006C63;
-  --tertiary-on-container: #97EADE;
-  --yellow: #FFD0D2;
-  --yellow-hover: #FFB2B7;
-  --surface: #FFF8F7;
-  --surface-low: #FFF0F0;
+  --navy: #080F1A;
+  --navy-dark: #050A12;
+  --inverse-surface: #0E2173;
+  --blue: #245BFF;
+  --blue-hover: #1A48DB;
+  --secondary: #0E2173;
+  --tertiary: #245BFF;
+  --tertiary-container: #D4F53C;
+  --tertiary-on-container: #080F1A;
+  --yellow: #D4F53C;
+  --yellow-hover: #C4E828;
+  --surface: #F7F9FF;
+  --surface-low: #EEF3FF;
   --white: #FFFFFF;
-  --text-dark: #271718;
-  --text-muted: #5B4041;
-  --border-light: #E3BDBF;
+  --text-dark: #080F1A;
+  --text-muted: #475569;
+  --border-light: #DCE4F5;
   --radius-sm: 8px;
   --radius-md: 16px;
   --radius-lg: 20px;
@@ -123,12 +123,12 @@ code {
 .btn-blue {
   background: var(--blue);
   color: var(--white);
-  box-shadow: 0 6px 18px rgba(149, 0, 42, 0.24);
+  box-shadow: 0 6px 18px rgba(36, 91, 255, 0.28);
 }
 
 .btn-blue:hover {
   background: var(--blue-hover);
-  box-shadow: 0 10px 24px rgba(190, 18, 60, 0.32);
+  box-shadow: 0 10px 24px rgba(36, 91, 255, 0.38);
 }
 
 .btn-yellow {
@@ -242,7 +242,7 @@ code {
 
 /* ================= SECTIONS & TYPOGRAPHY ================= */
 .navy-section {
-  background: var(--navy);
+  background: linear-gradient(160deg, var(--navy) 0%, #0E2173 100%);
   color: var(--white);
   position: relative;
   overflow: hidden;
@@ -333,8 +333,8 @@ h2 {
 .version-pill {
   font-size: 13.5px;
   color: var(--yellow);
-  background: rgba(255, 228, 146, 0.12);
-  border: 1px solid rgba(255, 228, 146, 0.3);
+  background: rgba(212, 245, 60, 0.12);
+  border: 1px solid rgba(212, 245, 60, 0.35);
   padding: 8px 14px;
   border-radius: 999px;
   font-weight: 500;
@@ -528,8 +528,8 @@ h2 {
 
 /* ================= T3 HUB CARD ================= */
 .t3hub-card {
-  background: rgba(255, 255, 255, 0.06);
-  border: 1px solid rgba(227, 189, 191, 0.28);
+  background: rgba(8, 15, 26, 0.55);
+  border: 1px solid rgba(36, 91, 255, 0.4);
   border-radius: var(--radius-lg);
   padding: 32px;
   backdrop-filter: blur(8px);
@@ -573,7 +573,7 @@ h2 {
   align-items: center;
   gap: 10px;
   background: var(--navy-dark);
-  border: 1px solid rgba(227, 189, 191, 0.35);
+  border: 1px solid rgba(36, 91, 255, 0.4);
   border-radius: var(--radius-sm);
   padding: 10px 12px;
   margin-bottom: 14px;
@@ -582,7 +582,7 @@ h2 {
 .copy-box code {
   background: transparent;
   border: none;
-  color: #FFEDEC;
+  color: #E2EBFF;
   font-size: 12.5px;
   overflow-x: auto;
   flex: 1;
@@ -628,7 +628,7 @@ h2 {
   border: 1px solid var(--border-light);
   border-radius: var(--radius-md);
   padding: 36px 30px;
-  box-shadow: 0 12px 34px rgba(39, 23, 24, 0.07);
+  box-shadow: 0 12px 34px rgba(8, 15, 26, 0.06);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -638,7 +638,7 @@ h2 {
   background: var(--blue);
   border-color: var(--blue);
   color: var(--white);
-  box-shadow: 0 14px 36px rgba(149, 0, 42, 0.24);
+  box-shadow: 0 14px 36px rgba(36, 91, 255, 0.28);
 }
 
 .quote-mark {
