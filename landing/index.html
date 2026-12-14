@@ -3,8 +3,108 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>t3Bridge — Universal P2P Business Application Bridge &amp; Mesh Network</title>
-  <meta name="description" content="Connect branch PCs and CA audit laptops directly to your office server. Run Tally Prime, Marg ERP, and Busy ERP over WAN like they’re on your LAN." />
+  <title>t3Bridge — Run Marg ERP, Tally Prime &amp; Busy Accounting Over Internet (LAN over WAN)</title>
+  <meta name="description" content="Run Marg ERP, Tally Prime, Busy Accounting, and office Windows SMB shares from different locations over the internet. Mount your HQ server drive (Z:\) on branch PCs and CA laptops with zero RDP lag and no static IP." />
+  <meta name="keywords" content="t3Bridge, t3sol, run Marg ERP over internet, Marg ERP remote access without static IP, Marg ERP multi branch network, Marg ERP LAN over WAN, Marg ERP AI+ remote access, connect Marg ERP from different locations, run Tally Prime from multiple locations, Tally Prime remote access over internet, Tally Prime without static IP, access Tally data from home, Tally Prime CA audit remote access, Tally ERP 9 over WAN, run Busy accounting software over internet, Busy ERP multi branch remote access, Busy software LAN over WAN, Busy SQL remote access without static IP, map network drive over internet Windows 10 11, SMB over WAN, P2P VPN for accounting software, RDP alternative for Tally Marg Busy, Virtual LAN for office server, no port forwarding remote server access" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="author" content="t3Bridge — t3sol.in" />
+  <link rel="canonical" href="https://t3bridge.t3sol.in/" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://t3bridge.t3sol.in/" />
+  <meta property="og:site_name" content="t3Bridge" />
+  <meta property="og:title" content="t3Bridge — Run Marg ERP, Tally Prime &amp; Busy Remotely Over Internet" />
+  <meta property="og:description" content="Connect branch PCs, godowns, and CA audit laptops directly to your office server over an encrypted P2P tunnel. No static IP, no router port forwarding, no slow RDP." />
+  <meta property="og:image" content="https://t3bridge.t3sol.in/logo.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="t3Bridge — Run Tally, Marg &amp; Busy Over WAN Like LAN" />
+  <meta name="twitter:description" content="Mount office server drives (Z:\) from different locations over the internet with WireGuard P2P encryption. Built for Marg ERP, Tally Prime &amp; Busy." />
+  <meta name="twitter:image" content="https://t3bridge.t3sol.in/logo.png" />
+
+  <!-- Structured Data: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "t3Bridge",
+    "alternateName": "t3Bridge P2P Business Application Bridge",
+    "url": "https://t3bridge.t3sol.in/",
+    "downloadUrl": "https://github.com/wintararaj-cmd/t3bridge-release/releases/download/v1.5.1/t3Bridge_1.5.1_x64-setup.exe",
+    "softwareVersion": "1.5.1",
+    "operatingSystem": "Windows 10, Windows 11, Windows Server 2016, Windows Server 2019, Windows Server 2022, Windows Server 2025",
+    "applicationCategory": "BusinessApplication",
+    "applicationSubCategory": "Remote Networking & ERP Bridge",
+    "description": "Peer-to-peer encrypted LAN-over-WAN bridge that lets businesses run Marg ERP, Tally Prime, Busy Accounting, and Windows SMB shares from multiple branches and remote locations without a static IP or RDP.",
+    "featureList": [
+      "Run Marg ERP 9+ and Marg ERP AI+ from different locations over internet",
+      "Access Tally Prime and Tally.ERP 9 multi-branch data without static IP",
+      "Connect Busy Accounting & SQL Server across remote offices",
+      "Direct WireGuard UDP P2P tunnel with ChaCha20-Poly1305 encryption",
+      "Native Windows drive mounting (Z:\\, M:\\, B:\\) with safe disconnect flush",
+      "Works behind CGNAT, JioFiber, Airtel broadband, and 4G/5G hotspots"
+    ],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR",
+      "description": "7-day free trial included"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How can I run Marg ERP from different locations over the internet without a static IP?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Install t3Bridge on your main office server in Host Mode and on your branch or home PC in Client Mode. Enter the Connect Code and password to mount your office server folder as a native Windows drive (such as Z:\\ or M:\\), then launch Marg ERP directly from that mapped drive over the encrypted P2P tunnel—no static IP or router port forwarding required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I access Tally Prime from home or multiple branches using t3Bridge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. t3Bridge bridges both Windows SMB file shares (Z:\\TallyData) and Tally License Server port 9000 over a low-latency encrypted tunnel, so CA auditors, accountants, and branch staff can open live Tally Prime companies from anywhere."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does t3Bridge support Busy Accounting Software over WAN?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Busy Accounting in both Access (file-share) and SQL Server (port 1433) modes works seamlessly over t3Bridge's virtual LAN IP (10.99.0.1) across different cities and broadband connections."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is t3Bridge different from Cloud RDP, AnyDesk, or traditional VPNs?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Screen-sharing tools like RDP, AnyDesk, or Cloud Servers only let one person control a screen or charge per user for laggy streaming. Traditional VPNs require a static IP and port forwarding. t3Bridge gives each branch PC native local-drive access directly to your HQ server with peer-to-peer NAT traversal and works behind CGNAT mobile hotspots and fiber broadband."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is my accounting data uploaded to the cloud?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Your Tally, Marg, and Busy files stay 100% on your own office server. t3Bridge establishes an end-to-end encrypted WireGuard tunnel directly between your authorized computers."
+        }
+      }
+    ]
+  }
+  </script>
+
   <link rel="icon" type="image/svg+xml" href="logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,9 +122,10 @@
 
       <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
         <a href="#features">Supported ERPs</a>
+        <a href="#use-cases">Remote Setup</a>
         <a href="#branches">Multi-Branch</a>
         <a href="#security">Security</a>
-        <a href="#apps">Apps</a>
+        <a href="#faq">FAQ</a>
       </nav>
 
       <div class="nav-actions">
@@ -561,6 +662,124 @@
     </div>
   </section>
 
+  <!-- ================= REMOTE ERP USE CASES (SEO-RICH SECTION) ================= -->
+  <section class="section navy-section" id="use-cases">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>
+          Run Desktop Accounting From
+          <span class="highlight-wrap">
+            Anywhere
+            <svg class="brush-underline" viewBox="0 0 230 22" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M4 16C68 5 166 5 226 14" stroke="#D4F53C" stroke-width="10" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h2>
+        <p class="banner-desc" style="margin-bottom:0;">
+          Access your main office server from branch offices, warehouses, CA firms, or home over any broadband or 4G/5G hotspot — without static IP, port forwarding, or expensive Cloud RDP.
+        </p>
+      </div>
+
+      <div class="use-cases-grid">
+        <article class="use-case-card">
+          <span class="use-case-tag">Marg ERP 9+ &amp; AI+</span>
+          <h3>Run Marg ERP Over Internet Across Branches</h3>
+          <p>
+            Connect remote billing counters, pharma godowns, and branch offices to your HQ Marg server. Mount your shared folder directly as <code>Z:\</code> or <code>M:\</code> with strict SMB byte-range locking for <code>.dbf</code>/<code>.cdx</code> files and zero database corruption.
+          </p>
+        </article>
+
+        <article class="use-case-card">
+          <span class="use-case-tag">Tally Prime &amp; ERP 9</span>
+          <h3>Multi-Location Tally Access &amp; CA Audit</h3>
+          <p>
+            Let accountants, branch managers, and CA auditors open live Tally Prime company data from home or another city. Bridges both SMB data drives and Tally License Server (Port 9000) without copying backups or paying per-user cloud hosting fees.
+          </p>
+        </article>
+
+        <article class="use-case-card">
+          <span class="use-case-tag">Busy Accounting &amp; SQL</span>
+          <h3>Busy ERP Multi-Branch LAN Over WAN</h3>
+          <p>
+            Run Busy Accounting Software in both Access file-share mode and SQL Server (Port 1433) mode over an encrypted peer-to-peer tunnel. Generate GST invoices, check live stock, and sync entries across cities as if every PC is on the same office LAN.
+          </p>
+        </article>
+
+        <article class="use-case-card">
+          <span class="use-case-tag">Windows SMB &amp; FoxPro</span>
+          <h3>Map Office Network Drives Without Static IP</h3>
+          <p>
+            Works behind CGNAT on JioFiber, Airtel Xstream, BSNL, and mobile hotspots. Share any Windows folder (<code>\\10.99.0.1\SharedData</code>) from your office PC and access it natively in Windows File Explorer from anywhere.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="section white-section" id="faq">
+    <div class="container">
+      <div class="section-header text-center">
+        <h2>
+          Frequently Asked
+          <span class="highlight-wrap">
+            Questions
+            <svg class="brush-underline" viewBox="0 0 220 22" fill="none" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M4 16C66 5 156 5 216 14" stroke="#D4F53C" stroke-width="11" stroke-linecap="round"/>
+            </svg>
+          </span>
+        </h2>
+        <p class="section-sub">
+          Everything you need to know about running Marg, Tally, and Busy remotely over the internet with t3Bridge.
+        </p>
+      </div>
+
+      <div class="faq-grid">
+        <article class="faq-item">
+          <h3>How do I run Marg ERP from different locations over the internet?</h3>
+          <p>
+            Install t3Bridge on your office server in <strong>Host Mode</strong> and on your remote PC in <strong>Client Mode</strong>. Enter your Connect Code and Host Password to mount the server share as a Windows drive (e.g., <code>Z:\</code>), then launch Marg ERP directly from that mapped drive.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Do I need a static IP or router port forwarding?</h3>
+          <p>
+            No. t3Bridge uses automatic STUN/UDP NAT hole-punching with an encrypted WebSocket relay fallback, so it works even on dynamic residential broadband, CGNAT, and 4G/5G mobile hotspots.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Can I access Tally Prime from home or a CA office without Tally on Cloud?</h3>
+          <p>
+            Yes. Your CA or remote staff can connect to your office PC using t3Bridge and access live Tally Prime data folders and Tally Server Port 9000 directly over a WireGuard-encrypted tunnel.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Does Busy Accounting Software work in multi-user mode over WAN?</h3>
+          <p>
+            Yes. Both Busy Access database shares and Busy SQL Server connections work seamlessly over t3Bridge’s virtual LAN subnet (<code>10.99.0.1</code>) across branches.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Why use t3Bridge instead of Remote Desktop (RDP), AnyDesk, or OpenVPN?</h3>
+          <p>
+            RDP and AnyDesk stream heavy screen video and block simultaneous local work or charge high per-seat cloud fees. Traditional VPNs require static IPs and complex firewall rules. t3Bridge gives native local-drive speed in 3 minutes.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3>Is my accounting data safe when internet disconnects?</h3>
+          <p>
+            Yes. All traffic is end-to-end encrypted with ChaCha20-Poly1305 / AES-256, and t3Bridge includes Windows Service auto-reconnect, sleep/wake protection, and clean SMB I/O flushing to protect <code>.dbf</code> and Tally files.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= FINAL CTA + FOOTER ================= -->
   <footer class="footer navy-section" id="footer">
     <div class="container final-cta text-center">
@@ -588,9 +807,10 @@
       <div class="footer-col">
         <h4>Product</h4>
         <a href="#features">Drive Mounting</a>
+        <a href="#use-cases">Remote ERP Setup</a>
         <a href="#branches">Multi-Branch Mesh</a>
         <a href="#security">Security</a>
-        <a href="#apps">Supported Apps</a>
+        <a href="#faq">FAQ</a>
       </div>
 
       <div class="footer-col">
@@ -610,8 +830,9 @@
     </div>
 
     <div class="container footer-bottom">
-      <span>&copy; 2026 t3Bridge Networks. Windows 10/11 &amp; Windows Server 2016–2025.</span>
+      <span>&copy; 2026 t3Bridge &mdash; A product from <a href="https://t3sol.in" target="_blank" rel="noopener noreferrer" style="color: var(--yellow); font-weight: 600;">t3 Solutions</a> (<a href="https://t3sol.in" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">t3sol.in</a>).</span>
       <div class="footer-bottom-links">
+        <a href="https://t3sol.in" target="_blank" rel="noopener noreferrer">t3sol.in</a>
         <a href="#security">Security</a>
         <a href="https://github.com/wintararaj-cmd/t3bridge-release" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
       </div>

@@ -721,6 +721,86 @@ h2 {
   color: rgba(255, 255, 255, 0.9);
 }
 
+/* ================= USE CASES & FAQ (SEO SECTIONS) ================= */
+.use-cases-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 44px;
+}
+
+.use-case-card {
+  background: rgba(8, 15, 26, 0.62);
+  border: 1px solid rgba(36, 91, 255, 0.38);
+  border-radius: var(--radius-md);
+  padding: 30px 28px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.use-case-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--yellow);
+}
+
+.use-case-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--navy);
+  background: var(--yellow);
+  padding: 4px 11px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.use-case-card h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--white);
+  margin-bottom: 10px;
+}
+
+.use-case-card p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.use-case-card code {
+  background: rgba(36, 91, 255, 0.18);
+  border-color: rgba(36, 91, 255, 0.45);
+  color: var(--yellow);
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+  box-shadow: 0 8px 24px rgba(8, 15, 26, 0.04);
+}
+
+.faq-item h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 10px;
+  line-height: 1.35;
+}
+
+.faq-item p {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
 /* ================= FOOTER ================= */
 .footer {
   padding-top: 96px;
@@ -807,6 +887,8 @@ h2 {
   .split-grid,
   .pricing-grid,
   .testimonials-grid,
+  .use-cases-grid,
+  .faq-grid,
   .footer-grid {
     grid-template-columns: 1fr;
   }
